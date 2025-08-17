@@ -1,0 +1,28 @@
+:root { --bg:#0b1020; --card:#111731; --text:#e8ebff; --muted:#aab2e6; --accent:#6aa9ff; --accent2:#8affc1; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: linear-gradient(120deg, #0b1020, #0f1230); color: var(--text); }
+a { color: var(--accent); text-decoration: none; }
+.container { max-width: 980px; margin: 0 auto; padding: 16px; }
+.nav { display:flex; align-items:center; justify-content:space-between; padding: 16px 0; }
+.nav ul { display:flex; gap: 16px; list-style:none; margin:0; padding:0; }
+.nav a { padding: 8px 12px; border-radius: 10px; }
+.nav a:hover { background: rgba(255,255,255,0.06); }
+.brand { font-weight:700; letter-spacing:.3px; }
+.content { padding: 24px 0 64px; }
+h1 { font-size: 40px; margin: 0 0 12px; }
+h3 { margin: 0 0 8px; }
+p { color: var(--text); opacity:.92; line-height:1.6; }
+.hero { padding: 48px; background: radial-gradient(1200px 600px at 10% -20%, rgba(106,169,255,.15), transparent), linear-gradient(0deg, rgba(255,255,255,.03), rgba(255,255,255,.03)); border: 1px solid rgba(255,255,255,.06); border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+.btn { display:inline-block; background: var(--accent); color:#000; font-weight:700; padding: 10px 16px; border-radius: 12px; margin-top: 10px; }
+.btn:hover { filter: brightness(1.1); }
+.btn-outline { background: transparent; color: var(--text); border: 1px solid rgba(255,255,255,.2); }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { padding: 18px; background: var(--card); border:1px solid rgba(255,255,255,.06); border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.tags { display:flex; flex-wrap: wrap; gap: 8px; list-style:none; padding:0; margin:8px 0 0; }
+.tags li { padding: 4px 8px; border-radius: 999px; background: rgba(106, 169, 255, .18); border: 1px solid rgba(106,169,255,.35); font-size: 12px; }
+.form { display:grid; gap: 14px; max-width: 520px; }
+input, textarea { width:100%; padding: 12px 14px; border-radius: 10px; background:#0b1024; color:var(--text); border:1px solid rgba(255,255,255,.12); }
+label { display:grid; gap:6px; font-size: 14px; color: var(--muted); }
+.list { display:grid; gap: 12px; }
+.footer { border-top: 1px solid rgba(255,255,255,.08); padding: 24px 0; background: #0a0f1d; }
+.muted { color: var(--muted); font-size: 12px; }
